@@ -1,0 +1,22 @@
+{
+  "pack": {
+    "pack_format": 63,
+	"supported_formats": {
+			"min_inclusive": 10,
+			"max_inclusive": 63
+		},
+    "description": "§7Enchanting in a new dimension! §aby Bray & Cyber, §3adapted for VR by Halfstorm"
+  },
+  "overlays": {
+        "entries": [
+            {
+                "directory": "1.21.6",
+                "formats": [56, 63]
+            },
+            {
+                "directory": "1.21.5",
+                "formats": [46, 55]
+            }
+        ]
+    }
+}
